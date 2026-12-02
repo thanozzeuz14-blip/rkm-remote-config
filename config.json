@@ -1,0 +1,5 @@
+{
+  "config_version": 1,
+  "api_base_url": "https://example-travels-obj-observation.trycloudflare.com/rkm/api/",
+  "minimum_app_version": 1
+}
